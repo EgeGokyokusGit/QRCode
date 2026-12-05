@@ -299,21 +299,17 @@
 </main>
 
 <script>
-/* =========================================================================
-   EINSTELLUNGEN: nur diesen Block anpassen
-   ========================================================================= */
+
 const CONFIG = {
-  // Web-App-URL aus Google Apps Script (endet auf /exec). Leer = Demo-Modus.
-  API_URL: "",
-  LV_NAME: "[Name der Lehrveranstaltung]",
-  UNI_NAME: "[Name der Universität]",
-  KONTAKT_EMAIL: "[eure.adresse@beispiel.at]",
-  LOESCHDATUM: "[TT.MM.JJJJ]",
-  KAFFEE_MARKE: "[erfundene Kaffeemarke]",
-  GEWINN: "[z. B. 500 €]"
+  API_URL: "https://script.google.com/macros/s/AKfycbylhGZca46Qk5MI3ZDwwdZCYNU1MPtZMCSNjKZa6S30wBCCtH-QGa0t4cbDXzYuHkOrnQ/exec",
+  LV_NAME: "Denkweisen der Informatik",
+  UNI_NAME: "TU Wien",
+  KONTAKT_EMAIL: "alikeremturk07@gmail.com",
+  LOESCHDATUM: "27.02.2027",
+  KAFFEE_MARKE: "Coffee Ducks",
+  GEWINN: "500 €"
 };
 
-/* Plakat-Varianten. Die QR-Codes zeigen auf .../?p=a bzw. .../?p=b */
 const VARIANTS = {
   a: {
     label: "Gewinnspiel",
